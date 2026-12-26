@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SG Digital — Nipani Taluka Documentation & Typing Center</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter, Noto Sans Kannada, Noto Sans Devanagari (for Marathi) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind Config for Custom Colors & Fonts -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              900: '#0f172a',
+              800: '#1e293b',
+              700: '#1e3a5f',
+              600: '#274b7a',
+            },
+            amberbrand: {
+              700: '#92400e',
+              600: '#b45309',
+              500: '#d97706',
+              100: '#fef3c7',
+              50: '#fffbeb',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans Kannada', 'Noto Sans Devanagari', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #f8fafc;
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sector-card-expand {
+      transition: all 0.25s ease;
+    }
+    .lang-btn-active {
+      background-color: #b45309;
+      color: #ffffff;
+      border-color: #b45309;
+    }
+  </style>
+</head>
+<body class="font-sans text-slate-900 antialiased selection:bg-amberbrand-100 selection:text-navy-900">
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur border-b border-slate-700/60 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between py-3 gap-3">
+        <!-- Brand Identity -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-amberbrand-600 text-white flex items-center justify-center font-extrabold text-lg shadow-inner border border-amberbrand-500/40">
+            SG
+          </div>
+          <div>
+            <div class="text-white font-bold text-lg leading-tight tracking-tight" data-i18n="brandName">SG Digital</div>
+            <div class="text-slate-300 text-xs font-medium leading-tight" data-i18n="brandSubtitle">Nipani Taluka Documentation & Typing Center</div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-200">
+          <a href="#services" class="hover:text-amberbrand-500 transition-colors" data-i18n="navServices">Services</a>
+          <a href="#sectors" class="hover:text-amberbrand-500 transition-colors" data-i18n="navSectors">11 Sectors</a>
+          <a href="#request-form" class="hover:text-amberbrand-500 transition-colors" data-i18n="navRequest">Request Form</a>
+        </nav>
+
+        <!-- Language Switcher: English | ಕನ್ನಡ | मराठी -->
+        <div class="flex items-center bg-navy-800 p-1 rounded-xl border border-slate-600/70" role="group" aria-label="Language Switcher">
+          <button type="button" onclick="setLanguage('en')" id="btn-lang-en"
+            class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all border border-transparent text-slate-200 hover:text-white lang-btn-active">
+            English
+          </button>
+          <button type="button" onclick="setLanguage('kn')" id="btn-lang-kn"
+            class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all border border-transparent text-slate-200 hover:text-white">
+            ಕನ್ನಡ
+          </button>
+          <button type="button" onclick="setLanguage('mr')" id="btn-lang-mr"
+            class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all border border-transparent text-slate-200 hover:text-white">
+            मराठी
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-br from-navy-900 via-navy-700 to-navy-900 text-white overflow-hidden">
+    <!-- Subtle architectural grid overlay -->
+    <div class="absolute inset-0 opacity-10 pointer-events-none"
+         style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 28px 28px;">
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amberbrand-600/20 border border-amberbrand-500/40 text-amberbrand-100 text-xs font-semibold mb-5">
+          <span class="w-2 h-2 rounded-full bg-amberbrand-500 animate-pulse"></span>
+          <span data-i18n="heroBadge">Karnataka-Accepted Official Formats · Walk-In Desk</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-5" data-i18n="heroTitle">
+          Precision Legal Typing, Documentation & Trilingual Translation in Nipani Taluka.
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-200 leading-relaxed mb-8 max-w-2xl" data-i18n="heroSubtitle">
+          SG Digital is your trusted physical documentation desk for affidavits, agreements, government office applications, and accurate Kannada–Marathi–English translations formatted strictly to Karnataka standards.
+        </p>
+
+        <!-- Primary & Secondary CTAs -->
+        <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-10">
+          <a href="#request-form"
+             class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-amberbrand-600 hover:bg-amberbrand-700 text-white font-semibold text-sm sm:text-base shadow-lg shadow-amberbrand-900/30 transition-all">
+            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            <span data-i18n="ctaRequest">Request a Document</span>
+          </a>
+
+          <a href="#services"
+             class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-sm sm:text-base backdrop-blur transition-all">
+            <span data-i18n="ctaBrowse">Browse Services</span>
+          </a>
+        </div>
+
+        <!-- Quick Trust Strip -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-6 border-t border-white/15">
+          <div class="flex items-center gap-2.5 text-xs sm:text-sm text-slate-100">
+            <svg class="w-4 h-4 text-amberbrand-500 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span data-i18n="trust1">Walk-in Desk · Nipani Taluka</span>
+          </div>
+          <div class="flex items-center gap-2.5 text-xs sm:text-sm text-slate-100">
+            <svg class="w-4 h-4 text-amberbrand-500 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span data-i18n="trust2">Kannada · Marathi · English</span>
+          </div>
+          <div class="flex items-center gap-2.5 text-xs sm:text-sm text-slate-100">
+            <svg class="w-4 h-4 text-amberbrand-500 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span data-i18n="trust3">Exact Format Preservation</span>
+          </div>
+          <div class="flex items-center gap-2.5 text-xs sm:text-sm text-slate-100">
+            <svg class="w-4 h-4 text-amberbrand-500 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span data-i18n="trust4">Print & Ready Handover</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-20">
+
+    <!-- CORE SERVICES SECTION -->
+    <section id="services" class="scroll-mt-24">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8">
+        <div>
+          <p class="text-amberbrand-600 font-bold text-xs uppercase tracking-wider mb-1" data-i18n="servicesEyebrow">Our Capabilities</p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900" data-i18n="servicesHeading">Core Documentation & Typing Services</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-1.5 max-w-2xl" data-i18n="servicesSubheading">
+            Official walk-in services designed for legal clarity, clean printing, and Karnataka documentation standards.
+          </p>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div id="service-filters" class="flex flex-wrap gap-2 mb-8">
+        <!-- Rendered dynamically by JS for instant translation -->
+      </div>
+
+      <!-- Services Grid -->
+      <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- 11 SECTORS & OFFICES SECTION -->
+    <section id="sectors" class="scroll-mt-24">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-6">
+        <div>
+          <p class="text-amberbrand-600 font-bold text-xs uppercase tracking-wider mb-1" data-i18n="sectorsEyebrow">Local Coverage</p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900" data-i18n="sectorsHeading">Nipani Taluka Sectors & Offices We Serve</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-1.5 max-w-2xl" data-i18n="sectorsSubheading">
+            Click any of the 11 sectors below to inspect its typical document checklist and pre-fill your request form in one tap.
+          </p>
+        </div>
+
+        <!-- Search Filter Input -->
+        <div class="w-full md:w-72">
+          <div class="relative">
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-3.35z" />
+            </svg>
+            <input type="text" id="sector-search" oninput="renderSectors()"
+                   placeholder="Search offices or documents..."
+                   class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amberbrand-600/30 focus:border-amberbrand-600 transition-all" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Sectors Grid (11 Categories) -->
+      <div id="sectors-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- WORKING PROTOTYPE REQUEST FORM -->
+    <section id="request-form" class="scroll-mt-24">
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+        <!-- Form Header Banner -->
+        <div class="bg-navy-900 text-white px-6 sm:px-8 py-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amberbrand-600/25 border border-amberbrand-500/40 text-amberbrand-100 text-[11px] font-bold uppercase tracking-wider mb-2">
+              <span data-i18n="formModeBadge">Prototype Preview Mode · Local Storage Only</span>
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold" data-i18n="formHeading">Request a Document / Walk-in Token</h2>
+            <p class="text-slate-300 text-xs sm:text-sm mt-1" data-i18n="formSubheading">
+              Submit a demo request below. Submissions save locally in your browser so you can test the flow before connecting Supabase or Firebase.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-8">
+          <!-- Success Confirmation Banner (Hidden by default) -->
+          <div id="form-confirmation" class="hidden mb-6 p-4 sm:p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900">
+            <div class="flex items-start gap-3">
+              <svg class="w-6 h-6 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <div class="space-y-1">
+                <h3 class="font-bold text-sm sm:text-base" id="confirm-title">Demo Request Saved!</h3>
+                <p class="text-xs sm:text-sm text-emerald-800" id="confirm-body"></p>
+                <p class="text-xs text-emerald-700 font-medium" data-i18n="confirmBackendNote">
+                  Note: In production, this form can be connected to Supabase or Firebase for live staff notifications.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <form id="doc-request-form" onsubmit="handleFormSubmit(event)" class="space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <!-- Full Name -->
+              <div>
+                <label for="input-name" class="block text-sm font-semibold text-navy-900 mb-1.5" data-i18n="labelName">Full Name *</label>
+                <input type="text" id="input-name" required
+                       class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-amberbrand-600/30 focus:border-amberbrand-600"
+                       placeholder="e.g. Rajesh Patil" />
+              </div>
+
+              <!-- Mobile Number -->
+              <div>
+                <label for="input-mobile" class="block text-sm font-semibold text-navy-900 mb-1.5" data-i18n="labelMobile">Mobile Number *</label>
+                <input type="tel" id="input-mobile" required pattern="[0-9]{10}" maxlength="10"
+                       class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-amberbrand-600/30 focus:border-amberbrand-600"
+                       placeholder="10-digit mobile number" />
+              </div>
+
+              <!-- Preferred Language -->
+              <div>
+                <label for="input-lang" class="block text-sm font-semibold text-navy-900 mb-1.5" data-i18n="labelPrefLang">Preferred Document Language *</label>
+                <select id="input-lang" required
+                        class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-amberbrand-600/30 focus:border-amberbrand-600">
+                  <option value="English">English</option>
+                  <option value="Kannada">ಕನ್ನಡ (Kannada)</option>
+                  <option value="Marathi">मराठी (Marathi)</option>
+                </select>
+              </div>
+
+              <!-- Urgency -->
+              <div>
+                <label for="input-urgency" class="block text-sm font-semibold text-navy-900 mb-1.5" data-i18n="labelUrgency">Turnaround / Urgency *</label>
+                <select id="input-urgency" required
+                        class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-amberbrand-600/30 focus:border-amberbrand-600">
+                  <option value="Standard" data-i18n="optStandard">Standard (Next Working Slot)</option>
+                  <option value="Same-Day Walk-in" data-i18n="optSameDay">Same-Day Walk-in Priority</option>
+                </select>
+              </div>
+
+              <!-- Sector / Office Dropdown -->
+              <div>
+                <label for="input-sector" class="block text-sm font-semibold text-navy-900 mb-1.5" data-i18n="labelSector">Sector / Office (11 Categories) *</label>
+                <select id="input-sector" required
+                        class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-amberbrand-600/30 focus:border-amberbrand-600">
+                  <!-- Populated dynamically -->
+                </select>
+              </div>
+
+              <!-- Service Needed Dropdown -->
+              <div>
+                <label for="input-service" class="block text-sm font-semibold text-navy-900 mb-1.5" data-i18n="labelService">Service Needed *</label>
+                <select id="input-service" required
+                        class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-amberbrand-600/30 focus:border-amberbrand-600">
+                  <!-- Populated dynamically -->
+                </select>
+              </div>
+            </div>
+
+            <!-- Document Details / Notes -->
+            <div>
+              <label for="input-notes" class="block text-sm font-semibold text-navy-900 mb-1.5" data-i18n="labelNotes">Document Details / Notes</label>
+              <textarea id="input-notes" rows="3"
+                        class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-amberbrand-600/30 focus:border-amberbrand-600"
+                        placeholder="Describe affidavit purpose, number of copies, source/target language, etc."></textarea>
+            </div>
+
+            <!-- Form Actions -->
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <button type="submit"
+                      class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-amberbrand-600 hover:bg-amberbrand-700 text-white font-semibold text-sm shadow-sm transition-all">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                <span data-i18n="btnSubmit">Generate Demo Request Token</span>
+              </button>
+
+              <button type="button" onclick="openWhatsAppPreview()"
+                      class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-semibold text-sm transition-all">
+                <svg class="w-4 h-4 mr-2 text-emerald-400" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2z"/>
+                </svg>
+                <span data-i18n="btnWhatsAppPreview">Preview WhatsApp Message</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Recent Demo Requests List -->
+          <div class="mt-10 pt-8 border-t border-slate-200">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <h3 class="text-base font-bold text-navy-900 flex items-center gap-2">
+                <span data-i18n="recentHeading">Recent Demo Requests</span>
+                <span id="recent-count" class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-bold">0</span>
+              </h3>
+              <button type="button" onclick="clearDemoData()"
+                      class="text-xs font-semibold text-red-600 hover:text-red-700 px-3 py-1.5 rounded-lg hover:bg-red-50 transition-colors"
+                      data-i18n="btnClearDemo">
+                Clear Demo Data
+              </button>
+            </div>
+
+            <div id="recent-requests-list" class="space-y-3">
+              <!-- Populated from localStorage -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- WhatsApp Message Preview Modal (Replaces alert) -->
+  <div id="wa-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-lg w-full overflow-hidden">
+      <div class="bg-navy-900 text-white px-5 py-4 flex items-center justify-between">
+        <h3 class="font-bold text-sm sm:text-base" data-i18n="waModalTitle">WhatsApp Inquiry Message Preview</h3>
+        <button type="button" onclick="closeWhatsAppPreview()" class="text-slate-300 hover:text-white p-1 rounded-lg">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-4">
+        <pre id="wa-preview-text" class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs sm:text-sm font-sans whitespace-pre-wrap text-slate-800"></pre>
+        <div class="flex items-center justify-end gap-2">
+          <button type="button" onclick="copyWhatsAppText()" id="btn-copy-wa"
+                  class="px-4 py-2 rounded-xl bg-amberbrand-600 hover:bg-amberbrand-700 text-white text-xs sm:text-sm font-semibold transition-all"
+                  data-i18n="btnCopyText">
+            Copy Message
+          </button>
+          <button type="button" onclick="closeWhatsAppPreview()"
+                  class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-semibold transition-all"
+                  data-i18n="btnClose">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Clean Footer -->
+  <footer class="bg-navy-900 text-slate-300 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div>
+          <div class="text-white font-bold text-lg" data-i18n="brandName">SG Digital</div>
+          <p class="text-sm text-slate-400 mt-1" data-i18n="footerDesc">
+            Nipani Taluka, Karnataka · Languages: Kannada, Marathi & English (Karnataka documentation standards)
+          </p>
+        </div>
+        <div class="text-xs sm:text-sm text-slate-400 space-y-1 md:text-right">
+          <p data-i18n="footerWalkin">Walk-in physical office prototype.</p>
+          <p class="text-amberbrand-500 font-medium" data-i18n="footerHosting">
+            Prototype build ready for static hosting on GitHub + Vercel / Netlify.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript: Trilingual Dictionary, Services, 11 Sectors, & LocalStorage Logic -->
+  <script>
+    let currentLang = 'en';
+    let activeServiceFilter = 'all';
+    let expandedSectorId = null;
+    const STORAGE_KEY = 'sg_digital_demo_requests_v1';
+
+    // Complete Trilingual UI Dictionary (English, Kannada, Marathi — Strictly NO Hindi)
+    const i18n = {
+      en: {
+        brandName: 'SG Digital',
+        brandSubtitle: 'Nipani Taluka Documentation & Typing Center',
+        navServices: 'Services',
+        navSectors: '11 Sectors',
+        navRequest: 'Request Form',
+        heroBadge: 'Karnataka-Accepted Official Formats · Walk-In Desk',
+        heroTitle: 'Precision Legal Typing, Documentation & Trilingual Translation in Nipani Taluka.',
+        heroSubtitle: 'SG Digital is your trusted physical documentation desk for affidavits, agreements, government office applications, and accurate Kannada–Marathi–English translations formatted strictly to Karnataka standards.',
+        ctaRequest: 'Request a Document',
+        ctaBrowse: 'Browse Services',
+        trust1: 'Walk-in Desk · Nipani Taluka',
+        trust2: 'Kannada · Marathi · English',
+        trust3: 'Exact Format Preservation',
+        trust4: 'Print & Ready Handover',
+        servicesEyebrow: 'Our Capabilities',
+        servicesHeading: 'Core Documentation & Typing Services',
+        servicesSubheading: 'Official walk-in services designed for legal clarity, clean printing, and Karnataka documentation standards.',
+        sectorsEyebrow: 'Local Coverage',
+        sectorsHeading: 'Nipani Taluka Sectors & Offices We Serve',
+        sectorsSubheading: 'Click any of the 11 sectors below to inspect its typical document checklist and pre-fill your request form in one tap.',
+        searchPlaceholder: 'Search offices or documents...',
+        prefillBtn: 'Pre-fill Request Form',
+        checklistTitle: 'Typical Document Needs:',
+        formModeBadge: 'Prototype Preview Mode · Local Storage Only',
+        formHeading: 'Request a Document / Walk-in Token',
+        formSubheading: 'Submit a demo request below. Submissions save locally in your browser so you can test the flow before connecting Supabase or Firebase.',
+        confirmBackendNote: 'Note: In production, this form can be connected to Supabase or Firebase for live staff notifications.',
+        labelName: 'Full Name *',
+        placeholderName: 'e.g. Rajesh Patil',
+        labelMobile: 'Mobile Number *',
+        placeholderMobile: '10-digit mobile number',
+        labelPrefLang: 'Preferred Document Language *',
+        labelUrgency: 'Turnaround / Urgency *',
+        optStandard: 'Standard (Next Working Slot)',
+        optSameDay: 'Same-Day Walk-in Priority',
+        labelSector: 'Sector / Office (11 Categories) *',
+        labelService: 'Service Needed *',
+        labelNotes: 'Document Details / Notes',
+        placeholderNotes: 'Describe affidavit purpose, number of copies, source/target language, etc.',
+        btnSubmit: 'Generate Demo Request Token',
+        btnWhatsAppPreview: 'Preview WhatsApp Message',
+        recentHeading: 'Recent Demo Requests',
+        btnClearDemo: 'Clear Demo Data',
+        emptyRecent: 'No demo requests saved yet. Submit the form above to test the workflow.',
+        waModalTitle: 'WhatsApp Inquiry Message Preview',
+        btnCopyText: 'Copy Message',
+        btnCopied: 'Copied!',
+        btnClose: 'Close',
+        footerDesc: 'Nipani Taluka, Karnataka · Languages: Kannada, Marathi & English (Karnataka documentation standards)',
+        footerWalkin: 'Walk-in physical office prototype.',
+        footerHosting: 'Prototype build ready for static hosting on GitHub + Vercel / Netlify.',
+        filters: {
+          all: 'All',
+          typing: 'Typing & Legal',
+          translation: 'Translation',
+          print: 'Print & Photo',
+          extras: 'Optional Extras'
+        }
+      },
+      kn: {
+        brandName: 'SG Digital',
+        brandSubtitle: 'ನಿಪ್ಪಾಣಿ ತಾಲೂಕು ದಾಖಲಾತಿ ಮತ್ತು ಟೈಪಿಂಗ್ ಕೇಂದ್ರ',
+        navServices: 'ಸೇವೆಗಳು',
+        navSectors: '11 ಇಲಾಖೆಗಳು',
+        navRequest: 'ಅರ್ಜಿ ಫಾರ್ಮ್',
+        heroBadge: 'ಕರ್ನಾಟಕ ಮಾನ್ಯ ಅಧಿಕೃತ ಮಾದರಿಗಳು · ನೇರ ಭೇಟಿ ಕೇಂದ್ರ',
+        heroTitle: 'ನಿಪ್ಪಾಣಿ ತಾಲೂಕಿನಲ್ಲಿ ನಿಖರ ಕಾನೂನು ಟೈಪಿಂಗ್, ದಾಖಲಾತಿ ಮತ್ತು ತ್ರಿಭಾಷಾ ಅನುವಾದ.',
+        heroSubtitle: 'ಅಫಿಡವಿಟ್‌ಗಳು, ಒಪ್ಪಂದಗಳು, ಸರ್ಕಾರಿ ಕಚೇರಿ ಅರ್ಜಿಗಳು ಮತ್ತು ಕರ್ನಾಟಕ ಮಾನದಂಡಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಕನ್ನಡ–ಮರಾಠಿ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಗಳಿಗಾಗಿ SG Digital ನಿಮ್ಮ ವಿಶ್ವಾಸಾರ್ಹ ಕೇಂದ್ರವಾಗಿದೆ.',
+        ctaRequest: 'ದಾಖಲೆಗಾಗಿ ವಿನಂತಿಸಿ',
+        ctaBrowse: 'ಸೇವೆಗಳನ್ನು ನೋಡಿ',
+        trust1: 'ನೇರ ಭೇಟಿ ಕೇಂದ್ರ · ನಿಪ್ಪಾಣಿ ತಾಲೂಕು',
+        trust2: 'ಕನ್ನಡ · ಮರಾಠಿ · ಇಂಗ್ಲಿಷ್',
+        trust3: 'ನಿಖರ ಮಾದರಿ ಸಂರಕ್ಷಣೆ',
+        trust4: 'ಪ್ರಿಂಟ್ ಮತ್ತು ಸಿದ್ಧ ಹಸ್ತಾಂತರ',
+        servicesEyebrow: 'ನಮ್ಮ ಸಾಮರ್ಥ್ಯಗಳು',
+        servicesHeading: 'ಪ್ರಮುಖ ದಾಖಲಾತಿ ಮತ್ತು ಟೈಪಿಂಗ್ ಸೇವೆಗಳು',
+        servicesSubheading: 'ಕಾನೂನು ಸ್ಪಷ್ಟತೆ, ಸ್ವಚ್ಛ ಮುದ್ರಣ ಮತ್ತು ಕರ್ನಾಟಕ ದಾಖಲಾತಿ ಮಾನದಂಡಗಳಿಗಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಲಾದ ನೇರ ಭೇಟಿ ಸೇವೆಗಳು.',
+        sectorsEyebrow: 'ಸ್ಥಳೀಯ ವ್ಯಾಪ್ತಿ',
+        sectorsHeading: 'ನಾವು ಸೇವೆ ನೀಡುವ ನಿಪ್ಪಾಣಿ ತಾಲೂಕಿನ 11 ಇಲಾಖೆಗಳು',
+        sectorsSubheading: 'ಅಗತ್ಯವಿರುವ ದಾಖಲೆಗಳ ಪಟ್ಟಿಯನ್ನು ನೋಡಲು ಮತ್ತು ಅರ್ಜಿಯನ್ನು ತಕ್ಷಣ ಭರ್ತಿ ಮಾಡಲು ಕೆಳಗಿನ ಯಾವುದೇ ಇಲಾಖೆಯ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.',
+        searchPlaceholder: 'ಕಚೇರಿಗಳು ಅಥವಾ ದಾಖಲೆಗಳನ್ನು ಹುಡುಕಿ...',
+        prefillBtn: 'ಅರ್ಜಿ ಫಾರ್ಮ್ ಭರ್ತಿ ಮಾಡಿ',
+        checklistTitle: 'ಸಾಮಾನ್ಯ ದಾಖಲೆ ಅಗತ್ಯಗಳು:',
+        formModeBadge: 'ಪ್ರೋಟೋಟೈಪ್ ಪೂರ್ವವೀಕ್ಷಣೆ · ಸ್ಥಳೀಯ ಸಂಗ್ರಹ ಮಾತ್ರ',
+        formHeading: 'ದಾಖಲೆ ವಿನಂತಿ / ನೇರ ಭೇಟಿ ಟೋಕನ್',
+        formSubheading: 'ಕೆಳಗೆ ಡೆಮೊ ವಿನಂತಿಯನ್ನು ಸಲ್ಲಿಸಿ. Supabase ಅಥವಾ Firebase ಜೋಡಿಸುವ ಮೊದಲು ಪರೀಕ್ಷಿಸಲು ಇದು ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಸಂಗ್ರಹವಾಗುತ್ತದೆ.',
+        confirmBackendNote: 'ಗಮನಿಸಿ: ಮುಂದೆ ಲೈವ್ ಸಿಬ್ಬಂದಿ ಸೂಚನೆಗಳಿಗಾಗಿ ಇದನ್ನು Supabase ಅಥವಾ Firebase ಗೆ ಜೋಡಿಸಬಹುದು.',
+        labelName: 'ಪೂರ್ಣ ಹೆಸರು *',
+        placeholderName: 'ಉದಾ: ರಾಜೇಶ್ ಪಾಟೀಲ್',
+        labelMobile: 'ಮೊಬೈಲ್ ಸಂಖ್ಯೆ *',
+        placeholderMobile: '10 ಅಂಕಿಗಳ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ',
+        labelPrefLang: 'ಆದ್ಯತೆಯ ದಾಖಲೆ ಭಾಷೆ *',
+        labelUrgency: 'ಅಗತ್ಯತೆಯ ಸಮಯ *',
+        optStandard: 'ಸಾಮಾನ್ಯ (ಮುಂದಿನ ಕಾರ್ಯ ಅವಧಿ)',
+        optSameDay: 'ಅದೇ ದಿನದ ನೇರ ಭೇಟಿ ಆದ್ಯತೆ',
+        labelSector: 'ಇಲಾಖೆ / ಕಚೇರಿ (11 ವರ್ಗಗಳು) *',
+        labelService: 'ಅಗತ್ಯವಿರುವ ಸೇವೆ *',
+        labelNotes: 'ದಾಖಲೆಯ ವಿವರಗಳು / ಟಿಪ್ಪಣಿ',
+        placeholderNotes: 'ಅಫಿಡವಿಟ್ ಉದ್ದೇಶ, ಪ್ರತಿಗಳ ಸಂಖ್ಯೆ, ಭಾಷೆಯ ವಿವರ ಬರೆಯಿರಿ...',
+        btnSubmit: 'ಡೆಮೊ ಟೋಕನ್ ಪಡೆಯಿರಿ',
+        btnWhatsAppPreview: 'WhatsApp ಸಂದೇಶ ಪೂರ್ವವೀಕ್ಷಣೆ',
+        recentHeading: 'ಇತ್ತೀಚಿನ ಡೆಮೊ ವಿನಂತಿಗಳು',
+        btnClearDemo: 'ಡೆಮೊ ಡೇಟಾ ಅಳಿಸಿ',
+        emptyRecent: 'ಯಾವುದೇ ಡೆಮೊ ವಿನಂತಿಗಳಿಲ್ಲ. ಪರೀಕ್ಷಿಸಲು ಮೇಲಿನ ಫಾರ್ಮ್ ಸಲ್ಲಿಸಿ.',
+        waModalTitle: 'WhatsApp ವಿಚಾರಣೆ ಸಂದೇಶ ಪೂರ್ವವೀಕ್ಷಣೆ',
+        btnCopyText: 'ಸಂದೇಶ ಕಾಪಿ ಮಾಡಿ',
+        btnCopied: 'ಕಾಪಿ ಆಯಿತು!',
+        btnClose: 'ಮುಚ್ಚಿ',
+        footerDesc: 'ನಿಪ್ಪಾಣಿ ತಾಲೂಕು, ಕರ್ನಾಟಕ · ಭಾಷೆಗಳು: ಕನ್ನಡ, ಮರಾಠಿ ಮತ್ತು ಇಂಗ್ಲಿಷ್ (ಕರ್ನಾಟಕ ದಾಖಲಾತಿ ಮಾನದಂಡಗಳು)',
+        footerWalkin: 'ನೇರ ಭೇಟಿ ಭೌತಿಕ ಕಚೇರಿ ಪ್ರೋಟೋಟೈಪ್.',
+        footerHosting: 'GitHub + Vercel / Netlify ನಲ್ಲಿ ಹೋಸ್ಟ್ ಮಾಡಲು ಸಿದ್ಧವಿರುವ ಪ್ರೋಟೋಟೈಪ್.',
+        filters: {
+          all: 'ಎಲ್ಲಾ',
+          typing: 'ಟೈಪಿಂಗ್ & ಕಾನೂನು',
+          translation: 'ಅನುವಾದ',
+          print: 'ಪ್ರಿಂಟ್ & ಫೋಟೋ',
+          extras: 'ಇತರೆ ಸೇವೆಗಳು'
+        }
+      },
+      mr: {
+        brandName: 'SG Digital',
+        brandSubtitle: 'निपाणी तालुका दस्तऐवजीकरण आणि टायपिंग केंद्र',
+        navServices: 'सेवा',
+        navSectors: '11 विभाग',
+        navRequest: 'अर्ज फॉर्म',
+        heroBadge: 'कर्नाटक मान्य अधिकृत नमुने · प्रत्यक्ष भेट केंद्र',
+        heroTitle: 'निपाणी तालुक्यात अचूक कायदेशीर टायपिंग, दस्तऐवजीकरण आणि त्रिभाषिक भाषांतर.',
+        heroSubtitle: 'प्रतिज्ञापत्रे, करारनामे, शासकीय अर्ज आणि कर्नाटक निकषांनुसार अचूक कन्नड–मराठी–इंग्रजी भाषांतरांसाठी SG Digital हे तुमचे विश्वासार्ह केंद्र आहे.',
+        ctaRequest: 'दस्तऐवजाची मागणी करा',
+        ctaBrowse: 'सेवा पहा',
+        trust1: 'प्रत्यक्ष भेट केंद्र · निपाणी तालुका',
+        trust2: 'कन्नड · मराठी · इंग्रजी',
+        trust3: 'अचूक फॉरमॅट जतन',
+        trust4: 'प्रिंट आणि तयार वितरण',
+        servicesEyebrow: 'आमच्या सेवा क्षमता',
+        servicesHeading: 'प्रमुख दस्तऐवजीकरण आणि टायपिंग सेवा',
+        servicesSubheading: 'कायदेशीर स्पष्टता, सुबक छपाई आणि कर्नाटक दस्तऐवजीकरण निकषांनुसार प्रत्यक्ष भेट सेवा.',
+        sectorsEyebrow: 'स्थानिक व्याप्ती',
+        sectorsHeading: 'आम्ही सेवा देत असलेले निपाणी तालुक्यातील 11 विभाग',
+        sectorsSubheading: 'लागणाऱ्या कागदपत्रांची यादी पाहण्यासाठी आणि अर्ज फॉर्म त्वरित भरण्यासाठी खालील कोणत्याही विभागावर क्लिक करा.',
+        searchPlaceholder: 'कार्यालये किंवा कागदपत्रे शोधा...',
+        prefillBtn: 'अर्ज फॉर्म पूर्व-भरा',
+        checklistTitle: 'सामान्य कागदपत्रांची गरज:',
+        formModeBadge: 'प्रोटोटाइप प्रिव्ह्यू मोड · फक्त लोकल स्टोरेज',
+        formHeading: 'दस्तऐवज विनंती / वॉक-इन टोकन',
+        formSubheading: 'खाली डेमो विनंती सबमिट करा. Supabase किंवा Firebase जोडण्यापूर्वी चाचणीसाठी ती तुमच्या ब्राउझरमध्ये जतन होते.',
+        confirmBackendNote: 'टीप: पुढे थेट कर्मचाऱ्यांना सूचना मिळण्यासाठी हा फॉर्म Supabase किंवा Firebase शी जोडला जाऊ शकतो.',
+        labelName: 'पूर्ण नाव *',
+        placeholderName: 'उदा. राजेश पाटील',
+        labelMobile: 'मोबाईल क्रमांक *',
+        placeholderMobile: '10 अंकी मोबाईल क्रमांक',
+        labelPrefLang: 'पसंतीची दस्तऐवज भाषा *',
+        labelUrgency: 'आवश्यकतेची वेळ *',
+        optStandard: 'सामान्य (पुढील कामाची वेळ)',
+        optSameDay: 'त्याच दिवशी प्राधान्य (वॉक-इन)',
+        labelSector: 'विभाग / कार्यालय (11 श्रेणी) *',
+        labelService: 'आवश्यक सेवा *',
+        labelNotes: 'दस्तऐवज तपशील / नोंद',
+        placeholderNotes: 'प्रतिज्ञापत्राचा उद्देश, प्रतींची संख्या, भाषेचा तपशील लिहा...',
+        btnSubmit: 'डेमो टोकन तयार करा',
+        btnWhatsAppPreview: 'WhatsApp संदेश प्रिव्ह्यू',
+        recentHeading: 'अलीकडील डेमो विनंत्या',
+        btnClearDemo: 'डेमो डेटा साफ करा',
+        emptyRecent: 'अजून कोणतीही डेमो विनंती नाही. चाचणीसाठी वरील फॉर्म सबमिट करा.',
+        waModalTitle: 'WhatsApp चौकशी संदेश प्रिव्ह्यू',
+        btnCopyText: 'संदेश कॉपी करा',
+        btnCopied: 'कॉपी झाले!',
+        btnClose: 'बंद करा',
+        footerDesc: 'निपाणी तालुका, कर्नाटक · भाषा: कन्नड, मराठी आणि इंग्रजी (कर्नाटक दस्तऐवजीकरण निकष)',
+        footerWalkin: 'प्रत्यक्ष भेट भौतिक कार्यालय प्रोटोटाइप.',
+        footerHosting: 'GitHub + Vercel / Netlify वर होस्ट करण्यासाठी तयार प्रोटोटाइप.',
+        filters: {
+          all: 'सर्व',
+          typing: 'टायपिंग आणि कायदेशीर',
+          translation: 'भाषांतर',
+          print: 'प्रिंट आणि फोटो',
+          extras: 'पर्यायी सेवा'
+        }
+      }
+    };
+
+    // Core Services Data (6 items)
+    const servicesData = [
+      {
+        id: 'legal_typing',
+        category: 'typing',
+        badge: { en: 'Core Service', kn: 'ಪ್ರಮುಖ ಸೇವೆ', mr: 'प्रमुख सेवा' },
+        title: {
+          en: 'Legal & General Document Typing',
+          kn: 'ಕಾನೂನು ಮತ್ತು ಸಾಮಾನ್ಯ ದಾಖಲೆ ಟೈಪಿಂಗ್',
+          mr: 'कायदेशीर आणि सामान्य दस्तऐवज टायपिंग'
+        },
+        desc: {
+          en: 'Affidavits, agreements, consent letters, petitions, declarations, mortgage docs, and exact official formatting.',
+          kn: 'ಅಫಿಡವಿಟ್‌ಗಳು, ಒಪ್ಪಂದಗಳು, ಸಮ್ಮತಿ ಪತ್ರಗಳು, ಅರ್ಜಿಗಳು, ಘೋಷಣೆಗಳು, ಅಡಮಾನ ದಾಖಲೆಗಳು ಮತ್ತು ನಿಖರ ಫಾರ್ಮ್ಯಾಟಿಂಗ್.',
+          mr: 'प्रतिज्ञापत्रे, करारनामे, संमतीपत्रे, अर्ज, घोषणापत्रे, गहाणखत दस्तऐवज आणि अचूक अधिकृत फॉरमॅटिंग.'
+        }
+      },
+      {
+        id: 'translation',
+        category: 'translation',
+        badge: { en: 'Karnataka Accepted', kn: 'ಕರ್ನಾಟಕ ಮಾನ್ಯ', mr: 'कर्नाटक मान्य' },
+        title: {
+          en: 'Translation Services',
+          kn: 'ಅನುವಾದ ಸೇವೆಗಳು',
+          mr: 'भाषांतर सेवा'
+        },
+        desc: {
+          en: 'Marathi ↔ English, Marathi ↔ Kannada, and Kannada ↔ English for Karnataka-accepted official documentation.',
+          kn: 'ಕರ್ನಾಟಕ ಮಾನ್ಯ ದಾಖಲಾತಿಗಳಿಗಾಗಿ ಮರಾಠಿ ↔ ಇಂಗ್ಲಿಷ್, ಮರಾಠಿ ↔ ಕನ್ನಡ ಮತ್ತು ಕನ್ನಡ ↔ ಇಂಗ್ಲಿಷ್ ಅನುವಾದ.',
+          mr: 'कर्नाटक मान्य अधिकृत दस्तऐवजांसाठी मराठी ↔ इंग्रजी, मराठी ↔ कन्नड आणि कन्नड ↔ इंग्रजी भाषांतर.'
+        }
+      },
+      {
+        id: 'passport_photo',
+        category: 'print',
+        badge: { en: 'Limited Desk', kn: 'ಸೀಮಿತ ಸೇವೆ', mr: 'मर्यादित सेवा' },
+        title: {
+          en: 'Passport Photos (Limited)',
+          kn: 'ಪಾಸ್‌ಪೋರ್ಟ್ ಫೋಟೋಗಳು (ಸೀಮಿತ)',
+          mr: 'पासपोर्ट फोटो (मर्यादित)'
+        },
+        desc: {
+          en: '8 neat copies printed on a 4×6-inch sheet with proper framing for official applications.',
+          kn: 'ಅಧಿಕೃತ ಅರ್ಜಿಗಳಿಗಾಗಿ ಸರಿಯಾದ ಫ್ರೇಮಿಂಗ್‌ನೊಂದಿಗೆ 4×6 ಇಂಚಿನ ಶೀಟ್‌ನಲ್ಲಿ 8 ಪ್ರತಿಗಳು.',
+          mr: 'अधिकृत अर्जांसाठी योग्य फ्रेमिंगसह 4×6 इंचाच्या शीटवर 8 सुबक प्रती.'
+        }
+      },
+      {
+        id: 'color_print',
+        category: 'print',
+        badge: { en: 'Walk-In Ready', kn: 'ನೇರ ಭೇಟಿ ಸಿದ್ಧ', mr: 'प्रत्यक्ष भेट तयार' },
+        title: {
+          en: 'Color Print & Xerox',
+          kn: 'ಕಲರ್ ಪ್ರಿಂಟ್ ಮತ್ತು ಜೆರಾಕ್ಸ್',
+          mr: 'कलर प्रिंट आणि झेरॉक्स'
+        },
+        desc: {
+          en: 'Crisp walk-in color printing and clear photocopying ready for government and office submissions.',
+          kn: 'ಸರ್ಕಾರಿ ಮತ್ತು ಕಚೇರಿ ಸಲ್ಲಿಕೆಗಳಿಗಾಗಿ ಸ್ಪಷ್ಟವಾದ ಕಲರ್ ಪ್ರಿಂಟಿಂಗ್ ಮತ್ತು ಫೋಟೋಕಾಪಿ.',
+          mr: 'शासकीय आणि कार्यालयीन सादरीकरणासाठी स्पष्ट कलर प्रिंटिंग आणि झेरॉक्स.'
+        }
+      },
+      {
+        id: 'optional_extras',
+        category: 'extras',
+        badge: { en: 'When Available', kn: 'ಲಭ್ಯವಿದ್ದಾಗ', mr: 'उपलब्ध असल्यास' },
+        title: {
+          en: 'Optional PDF, Biodata & Resume',
+          kn: 'PDF, ಬಯೋಡೇಟಾ ಮತ್ತು ರೆಸ್ಯೂಮ್',
+          mr: 'PDF, बायोडाटा आणि रिझ्युमे'
+        },
+        desc: {
+          en: 'Clean document formatting, biodata creation, resume preparation, and PDF compilation when available.',
+          kn: 'ಲಭ್ಯವಿದ್ದಾಗ ಸ್ವಚ್ಛ ಫಾರ್ಮ್ಯಾಟಿಂಗ್, ಬಯೋಡೇಟಾ ರಚನೆ, ರೆಸ್ಯೂಮ್ ತಯಾರಿಕೆ ಮತ್ತು PDF ಸಿದ್ಧತೆ.',
+          mr: 'उपलब्ध असल्यास सुबक फॉरमॅटिंग, बायोडाटा तयार करणे, रिझ्युमे आणि PDF संकलन.'
+        }
+      },
+      {
+        id: 'referral_scan',
+        category: 'extras',
+        badge: { en: 'Referral Only', kn: 'ಉಲ್ಲೇಖದ ಮೇಲೆ ಮಾತ್ರ', mr: 'फक्त संदर्भाद्वारे' },
+        title: {
+          en: 'Scanning & General Printing',
+          kn: 'ಸ್ಕ್ಯಾನಿಂಗ್ ಮತ್ತು ಸಾಮಾನ್ಯ ಪ್ರಿಂಟಿಂಗ್',
+          mr: 'स्कॅनिंग आणि सामान्य प्रिंटिंग'
+        },
+        desc: {
+          en: 'Available strictly via referrals for trusted local documentation requirements.',
+          kn: 'ನಂಬಿಕಸ್ಥ ಸ್ಥಳೀಯ ದಾಖಲಾತಿ ಅಗತ್ಯಗಳಿಗಾಗಿ ಕೇವಲ ಉಲ್ಲೇಖದ (ರೆಫರಲ್) ಮೂಲಕ ಲಭ್ಯವಿದೆ.',
+          mr: 'विश्वासार्ह स्थानिक दस्तऐवजीकरण गरजांसाठी फक्त संदर्भाद्वारे (रेफरल) उपलब्ध.'
+        }
+      }
+    ];
+
+    // All 11 Nipani Taluka Sectors & Offices
+    const sectorsData = [
+      {
+        id: 1,
+        defaultService: 'legal_typing',
+        title: { en: 'Revenue, Taluka, CMC & Sub-Registrar Offices', kn: 'ಕಂದಾಯ, ತಾಲೂಕು, ನಗರಸಭೆ & ಸಬ್-ರಿಜಿಸ್ಟ್ರಾರ್ ಕಚೇರಿಗಳು', mr: 'महसूल, तालुका, नगरपरिषद आणि दुय्यम निबंधक कार्यालये' },
+        docs: {
+          en: ['Affidavits & Declarations', 'Marriage Registration Prep', 'Municipal Applications', 'Land / RTC-Related Typing'],
+          kn: ['ಅಫಿಡವಿಟ್‌ಗಳು & ಘೋಷಣೆಗಳು', 'ವಿವಾಹ ನೋಂದಣಿ ಸಿದ್ಧತೆ', 'ನಗರಸಭೆ ಅರ್ಜಿಗಳು', 'ಭೂಮಿ / RTC ಸಂಬಂಧಿತ ಟೈಪಿಂಗ್'],
+          mr: ['प्रतिज्ञापत्रे आणि घोषणापत्रे', 'विवाह नोंदणी तयारी', 'नगरपरिषद अर्ज', 'जमीन / RTC संबंधित टायपिंग']
+        }
+      },
+      {
+        id: 2,
+        defaultService: 'legal_typing',
+        title: { en: '27 Gram Panchayats', kn: '27 ಗ್ರಾಮ ಪಂಚಾಯಿತಿಗಳು', mr: '27 ग्रामपंचायती' },
+        docs: {
+          en: ['NOC Letters', 'Resolutions & Applications', 'Village Certificates Typing'],
+          kn: ['NOC ಪತ್ರಗಳು', 'ಠರಾವುಗಳು & ಅರ್ಜಿಗಳು', 'ಗ್ರಾಮ ಪ್ರಮಾಣಪತ್ರ ಟೈಪಿಂಗ್'],
+          mr: ['NOC पत्रे', 'ठराव आणि अर्ज', 'ग्राम प्रमाणपत्र टायपिंग']
+        }
+      },
+      {
+        id: 3,
+        defaultService: 'legal_typing',
+        title: { en: 'CDPO & Anganwadi', kn: 'CDPO ಮತ್ತು ಅಂಗನವಾಡಿ', mr: 'CDPO आणि अंगणवाडी' },
+        docs: {
+          en: ['Rent Agreements', 'Joining Documents', 'Staff Records & Applications'],
+          kn: ['ಬಾಡಿಗೆ ಒಪ್ಪಂದಗಳು', 'ಸೇರ್ಪಡೆ ದಾಖಲೆಗಳು', 'ಸಿಬ್ಬಂದಿ ದಾಖಲೆಗಳು'],
+          mr: ['भाडे करारनामे', 'रुजू होण्याची कागदपत्रे', 'कर्मचारी नोंदी आणि अर्ज']
+        }
+      },
+      {
+        id: 4,
+        defaultService: 'optional_extras',
+        title: { en: 'Schools & Colleges', kn: 'ಶಾಲೆಗಳು ಮತ್ತು ಕಾಲೇಜುಗಳು', mr: 'शाळा आणि महाविद्यालये' },
+        docs: {
+          en: ['Bonafide Requests', 'Admission Declarations', 'Project & Application Typing'],
+          kn: ['ಬೋನಾಫೈಡ್ ವಿನಂತಿಗಳು', 'ಪ್ರವೇಶ ಘೋಷಣೆಗಳು', 'ಪ್ರಾಜೆಕ್ಟ್ & ಅರ್ಜಿ ಟೈಪಿಂಗ್'],
+          mr: ['बोनाफाईड विनंत्या', 'प्रवेश घोषणापत्रे', 'प्रकल्प आणि अर्ज टायपिंग']
+        }
+      },
+      {
+        id: 5,
+        defaultService: 'legal_typing',
+        title: { en: 'Banks', kn: 'ಬ್ಯಾಂಕ್‌ಗಳು', mr: 'बँका' },
+        docs: {
+          en: ['Death & Legal-Heir Claim Paperwork', 'KYC / Nomination Letters', 'Bank Affidavits'],
+          kn: ['ಮರಣ & ಕಾನೂನು ವಾರಸುದಾರ ಕ್ಲೈಮ್', 'KYC / ನಾಮನಿರ್ದೇಶನ ಪತ್ರಗಳು', 'ಬ್ಯಾಂಕ್ ಅಫಿಡವಿಟ್‌ಗಳು'],
+          mr: ['मृत्यू आणि कायदेशीर वारस दावा कागदपत्रे', 'KYC / नामनिर्देशन पत्रे', 'बँक प्रतिज्ञापत्रे']
+        }
+      },
+      {
+        id: 6,
+        defaultService: 'legal_typing',
+        title: { en: 'Gas Agencies', kn: 'ಗ್ಯಾಸ್ ಏಜೆನ್ಸಿಗಳು', mr: 'गॅस एजन्सी' },
+        docs: {
+          en: ['Transfer Letters', 'KYC Affidavits', 'Address / Name Declarations'],
+          kn: ['ವರ್ಗಾವಣೆ ಪತ್ರಗಳು', 'KYC ಅಫಿಡವಿಟ್‌ಗಳು', 'ವಿಳಾಸ / ಹೆಸರು ಘೋಷಣೆಗಳು'],
+          mr: ['हस्तांतरण पत्रे', 'KYC प्रतिज्ञापत्रे', 'पत्ता / नाव घोषणापत्रे']
+        }
+      },
+      {
+        id: 7,
+        defaultService: 'legal_typing',
+        title: { en: 'APMC Market', kn: 'APMC ಮಾರುಕಟ್ಟೆ', mr: 'APMC बाजारपेठ' },
+        docs: {
+          en: ['Trader Letters', 'License Applications', 'Business Agreements'],
+          kn: ['ವ್ಯಾಪಾರಿ ಪತ್ರಗಳು', 'ಪರವಾನಗಿ ಅರ್ಜಿಗಳು', 'ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು'],
+          mr: ['व्यापारी पत्रे', 'परवाना अर्ज', 'व्यावसायिक करारनामे']
+        }
+      },
+      {
+        id: 8,
+        defaultService: 'legal_typing',
+        title: { en: 'Transport & RTO', kn: 'ಸಾರಿಗೆ ಮತ್ತು RTO', mr: 'परिवहन आणि RTO' },
+        docs: {
+          en: ['Ownership / Transfer Typing', 'Vehicle Affidavits', 'RTO Applications'],
+          kn: ['ಮಾಲೀಕತ್ವ / ವರ್ಗಾವಣೆ ಟೈಪಿಂಗ್', 'ವಾಹನ ಅಫಿಡವಿಟ್‌ಗಳು', 'RTO ಅರ್ಜಿಗಳು'],
+          mr: ['मालकी / हस्तांतरण टायपिंग', 'वाहन प्रतिज्ञापत्रे', 'RTO अर्ज']
+        }
+      },
+      {
+        id: 9,
+        defaultService: 'translation',
+        title: { en: 'Hospitals & Clinics', kn: 'ಆಸ್ಪತ್ರೆಗಳು ಮತ್ತು ಕ್ಲಿನಿಕ್‌ಗಳು', mr: 'रुग्णालये आणि क्लिनिक्स' },
+        docs: {
+          en: ['Consent Forms', 'Claim Support Typing', 'Medical Certificate Translation'],
+          kn: ['ಸಮ್ಮತಿ ಫಾರ್ಮ್‌ಗಳು', 'ಕ್ಲೈಮ್ ಬೆಂಬಲ ಟೈಪಿಂಗ್', 'ಪ್ರಮಾಣಪತ್ರ ಅನುವಾದ'],
+          mr: ['संमती फॉर्म', 'क्लेम सपोर्ट टायपिंग', 'प्रमाणपत्र भाषांतर']
+        }
+      },
+      {
+        id: 10,
+        defaultService: 'legal_typing',
+        title: { en: 'Police Station', kn: 'ಪೊಲೀಸ್ ಠಾಣೆ', mr: 'पोलीस स्टेशन' },
+        docs: {
+          en: ['Complaint Applications', 'Character / Verification Requests', 'Affidavits'],
+          kn: ['ದೂರು ಅರ್ಜಿಗಳು', 'ನಡತೆ / ಪರಿಶೀಲನಾ ಅರ್ಜಿಗಳು', 'ಅಫಿಡವಿಟ್‌ಗಳು'],
+          mr: ['तक्रार अर्ज', 'चारित्र्य / पडताळणी अर्ज', 'प्रतिज्ञापत्रे']
+        }
+      },
+      {
+        id: 11,
+        defaultService: 'passport_photo',
+        title: { en: 'Army Aspirants', kn: 'ಸೇನಾ ಆಕಾಂಕ್ಷಿಗಳು', mr: 'सैन्य भरती उमेदवार' },
+        docs: {
+          en: ['Physical / Recruitment Declarations', 'Biodata & Document Sets', 'Passport Photos (8 Copies)'],
+          kn: ['ದೈಹಿಕ / ನೇಮಕಾತಿ ಘೋಷಣೆಗಳು', 'ಬಯೋಡೇಟಾ & ದಾಖಲೆ ಸೆಟ್', 'ಪಾಸ್‌ಪೋರ್ಟ್ ಫೋಟೋಗಳು (8 ಪ್ರತಿಗಳು)'],
+          mr: ['शारीरिक / भरती घोषणापत्रे', 'बायोडाटा आणि कागदपत्रे संच', 'पासपोर्ट फोटो (8 प्रती)']
+        }
+      }
+    ];
+
+    // Switch Language Handler
+    function setLanguage(lang) {
+      currentLang = lang;
+      ['en', 'kn', 'mr'].forEach(l => {
+        const btn = document.getElementById(`btn-lang-${l}`);
+        if (l === lang) btn.classList.add('lang-btn-active');
+        else btn.classList.remove('lang-btn-active');
+      });
+
+      const dict = i18n[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      // Update placeholders
+      document.getElementById('sector-search').placeholder = dict.searchPlaceholder;
+      document.getElementById('input-name').placeholder = dict.placeholderName;
+      document.getElementById('input-mobile').placeholder = dict.placeholderMobile;
+      document.getElementById('input-notes').placeholder = dict.placeholderNotes;
+
+      renderServiceFilters();
+      renderServices();
+      renderSectors();
+      populateFormDropdowns();
+      renderRecentRequests();
+    }
+
+    // Render Service Category Filter Pills
+    function renderServiceFilters() {
+      const container = document.getElementById('service-filters');
+      const labels = i18n[currentLang].filters;
+      container.innerHTML = Object.entries(labels).map(([key, label]) => {
+        const isActive = activeServiceFilter === key;
+        return `
+          <button type="button" onclick="setServiceFilter('${key}')"
+            class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all ${
+              isActive
+                ? 'bg-navy-900 text-white border-navy-900 shadow-sm'
+                : 'bg-white text-slate-700 border-slate-300 hover:border-amberbrand-600 hover:text-amberbrand-600'
+            }">
+            ${label}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function setServiceFilter(cat) {
+      activeServiceFilter = cat;
+      renderServiceFilters();
+      renderServices();
+    }
+
+    // Render Services Grid
+    function renderServices() {
+      const grid = document.getElementById('services-grid');
+      const filtered = activeServiceFilter === 'all'
+        ? servicesData
+        : servicesData.filter(s => s.category === activeServiceFilter);
+
+      grid.innerHTML = filtered.map(service => `
+        <article class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm hover:shadow-md hover:border-amberbrand-500/50 transition-all flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-full bg-amberbrand-50 text-amberbrand-700 border border-amberbrand-100 text-[11px] font-bold uppercase tracking-wide mb-3">
+              ${service.badge[currentLang]}
+            </span>
+            <h3 class="text-base sm:text-lg font-bold text-navy-900 leading-snug mb-2">
+              ${service.title[currentLang]}
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              ${service.desc[currentLang]}
+            </p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Render 11 Nipani Taluka Sector Cards
+    function renderSectors() {
+      const grid = document.getElementById('sectors-grid');
+      const q = (document.getElementById('sector-search').value || '').toLowerCase().trim();
+      const dict = i18n[currentLang];
+
+      const filtered = sectorsData.filter(sec => {
+        if (!q) return true;
+        const allText = [
+          sec.title.en, sec.title.kn, sec.title.mr,
+          ...sec.docs.en, ...sec.docs.kn, ...sec.docs.mr
+        ].join(' ').toLowerCase();
+        return allText.includes(q);
+      });
+
+      grid.innerHTML = filtered.map(sec => {
+        const isExpanded = expandedSectorId === sec.id;
+        return `
+          <div class="sector-card-expand bg-white rounded-2xl border ${isExpanded ? 'border-amberbrand-600 ring-2 ring-amberbrand-600/15 shadow-md' : 'border-slate-200 shadow-sm hover:border-slate-300'} overflow-hidden">
+            <button type="button" onclick="toggleSector(${sec.id})" class="w-full text-left p-4 sm:p-5 flex items-start justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg ${isExpanded ? 'bg-amberbrand-600 text-white' : 'bg-navy-900/5 text-navy-900'} text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">
+                  ${sec.id}
+                </span>
+                <span class="font-bold text-sm sm:text-base text-navy-900 leading-snug">
+                  ${sec.title[currentLang]}
+                </span>
+              </div>
+              <svg class="w-4 h-4 text-slate-400 shrink-0 mt-1 transition-transform ${isExpanded ? 'rotate-180 text-amberbrand-600' : ''}" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+
+            ${isExpanded ? `
+              <div class="px-4 sm:px-5 pb-5 pt-1 border-t border-slate-100 bg-slate-50/70">
+                <p class="text-xs font-bold text-slate-500 uppercase tracking-wide mb-2 mt-2">${dict.checklistTitle}</p>
+                <ul class="space-y-1.5 mb-4">
+                  ${sec.docs[currentLang].map(d => `
+                    <li class="flex items-center gap-2 text-xs sm:text-sm text-slate-700">
+                      <span class="w-1.5 h-1.5 rounded-full bg-amberbrand-600 shrink-0"></span>
+                      <span>${d}</span>
+                    </li>
+                  `).join('')}
+                </ul>
+                <button type="button" onclick="prefillForm(${sec.id}, '${sec.defaultService}')"
+                  class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-amberbrand-600 hover:bg-amberbrand-700 text-white text-xs sm:text-sm font-semibold transition-all shadow-sm">
+                  ${dict.prefillBtn} →
+                </button>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function toggleSector(id) {
+      expandedSectorId = expandedSectorId === id ? null : id;
+      renderSectors();
+    }
+
+    function prefillForm(sectorId, serviceId) {
+      const sec = sectorsData.find(s => s.id === sectorId);
+      document.getElementById('input-sector').value = String(sectorId);
+      document.getElementById('input-service').value = serviceId;
+      if (sec) {
+        document.getElementById('input-notes').value = sec.docs[currentLang].join(', ');
+      }
+      document.getElementById('request-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    // Populate Form Dropdowns with Current Language
+    function populateFormDropdowns() {
+      const sectorSelect = document.getElementById('input-sector');
+      const prevSector = sectorSelect.value;
+      sectorSelect.innerHTML = sectorsData.map(s =>
+        `<option value="${s.id}">${s.id}. ${s.title[currentLang]}</option>`
+      ).join('');
+      if (prevSector) sectorSelect.value = prevSector;
+
+      const serviceSelect = document.getElementById('input-service');
+      const prevService = serviceSelect.value;
+      serviceSelect.innerHTML = servicesData.map(s =>
+        `<option value="${s.id}">${s.title[currentLang]}</option>`
+      ).join('');
+      if (prevService) serviceSelect.value = prevService;
+    }
+
+    // Form Submission (Client-Side LocalStorage Prototype)
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('input-name').value.trim();
+      const mobile = document.getElementById('input-mobile').value.trim();
+      const prefLang = document.getElementById('input-lang').value;
+      const urgency = document.getElementById('input-urgency').value;
+      const sectorId = Number(document.getElementById('input-sector').value);
+      const serviceId = document.getElementById('input-service').value;
+      const notes = document.getElementById('input-notes').value.trim();
+
+      const sectorObj = sectorsData.find(s => s.id === sectorId);
+      const serviceObj = servicesData.find(s => s.id === serviceId);
+      const token = 'SGD-' + (1000 + Math.floor(Math.random() * 9000));
+
+      const record = {
+        token,
+        name,
+        mobile,
+        prefLang,
+        urgency,
+        sector: sectorObj ? sectorObj.title.en : String(sectorId),
+        service: serviceObj ? serviceObj.title.en : serviceId,
+        notes,
+        createdAt: new Date().toLocaleString('en-IN')
+      };
+
+      const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      existing.unshift(record);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(existing.slice(0, 10)));
+
+      // Show confirmation banner
+      const confirmBox = document.getElementById('form-confirmation');
+      document.getElementById('confirm-title').textContent = `Demo Request Saved! Token: ${token}`;
+      document.getElementById('confirm-body').textContent = `${name} (${mobile}) · ${record.service} · ${record.urgency}`;
+      confirmBox.classList.remove('hidden');
+
+      e.target.reset();
+      populateFormDropdowns();
+      renderRecentRequests();
+    }
+
+    function renderRecentRequests() {
+      const container = document.getElementById('recent-requests-list');
+      const countBadge = document.getElementById('recent-count');
+      const records = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      countBadge.textContent = records.length;
+
+      if (records.length === 0) {
+        container.innerHTML = `<p class="text-xs sm:text-sm text-slate-500 italic">${i18n[currentLang].emptyRecent}</p>`;
+        return;
+      }
+
+      container.innerHTML = records.map(r => `
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="px-2 py-0.5 rounded-md bg-navy-900 text-white text-xs font-bold">${r.token}</span>
+              <span class="font-bold text-sm text-navy-900">${r.name}</span>
+              <span class="text-xs text-slate-500">· ${r.mobile}</span>
+            </div>
+            <p class="text-xs text-slate-700">${r.sector} — <strong>${r.service}</strong> (${r.prefLang})</p>
+            ${r.notes ? `<p class="text-xs text-slate-500 mt-0.5">${r.notes}</p>` : ''}
+          </div>
+          <div class="text-xs text-slate-500 sm:text-right shrink-0">
+            <span class="inline-block px-2 py-0.5 rounded-full bg-amberbrand-100 text-amberbrand-700 font-semibold">${r.urgency}</span>
+            <div class="mt-1">${r.createdAt}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function clearDemoData() {
+      localStorage.removeItem(STORAGE_KEY);
+      document.getElementById('form-confirmation').classList.add('hidden');
+      renderRecentRequests();
+    }
+
+    // WhatsApp Message Preview Modal Logic
+    function openWhatsAppPreview() {
+      const name = document.getElementById('input-name').value.trim() || '[Your Name]';
+      const mobile = document.getElementById('input-mobile').value.trim() || '[Mobile]';
+      const prefLang = document.getElementById('input-lang').value;
+      const urgency = document.getElementById('input-urgency').value;
+      const sectorId = Number(document.getElementById('input-sector').value);
+      const serviceId = document.getElementById('input-service').value;
+      const notes = document.getElementById('input-notes').value.trim() || 'Not specified';
+
+      const sec = sectorsData.find(s => s.id === sectorId);
+      const srv = servicesData.find(s => s.id === serviceId);
+
+      const message =
+`Hello SG Digital (Nipani Taluka),
+I would like to request a documentation service:
+
+• Name: ${name}
+• Mobile: ${mobile}
+• Language: ${prefLang}
+• Sector/Office: ${sec ? sec.title.en : ''}
+• Service: ${srv ? srv.title.en : ''}
+• Urgency: ${urgency}
+• Notes: ${notes}
+
+Please share the walk-in slot and required original documents.`;
+
+      document.getElementById('wa-preview-text').textContent = message;
+      document.getElementById('wa-modal').classList.remove('hidden');
+    }
+
+    function closeWhatsAppPreview() {
+      document.getElementById('wa-modal').classList.add('hidden');
+      document.getElementById('btn-copy-wa').textContent = i18n[currentLang].btnCopyText;
+    }
+
+    function copyWhatsAppText() {
+      const text = document.getElementById('wa-preview-text').textContent;
+      const temp = document.createElement('textarea');
+      temp.value = text;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+      document.getElementById('btn-copy-wa').textContent = i18n[currentLang].btnCopied;
+    }
+
+    // Initialize Application
+    window.onload = function () {
+      setLanguage('en');
+    };
+  </script>
+</body>
+</html>
